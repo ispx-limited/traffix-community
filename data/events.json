@@ -2189,6 +2189,36 @@
    "updated_at": "2026-11-14T01:33:27.597430+00:00"
   },
   {
+   "id": 99,
+   "title": {
+    "id": 90,
+    "name": "FARCRY 3 Classic Edition and FARCRY 3: Blood Dragon Classic Edition (Nintendo Switch 2)",
+    "slug": "farcry-3-classic-edition-and-farcry-3-blood-dragon-classic-edition-nintendo-swit",
+    "steam_app_id": null,
+    "image_url": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/kWlBJg7mwJ4c3Jxf86PsS/7707ee4b55c8fdf0fee390d2b61034f6/FC3_Switch_2.jpg"
+   },
+   "kind": "game_release",
+   "name": "Far Cry 3 Classic Edition and Far Cry 3: Blood Dragon Classic Edition for Nintendo Switch 2",
+   "version": null,
+   "platforms": [
+    "switch"
+   ],
+   "starts_at": "2027-03-01T00:00:00+00:00",
+   "date_precision": "month",
+   "preload_at": null,
+   "preload_precision": "day",
+   "size_gb": 15.0,
+   "size_basis": "estimated",
+   "service": null,
+   "popularity_tier": "medium",
+   "impact_score": 24,
+   "summary": "Ubisoft says both ports come to Switch 2 in Spring 2027, so the start date is 1 March 2027. No page I opened gave a size for these ports or for the original on a comparable platform, so there is no estimate.",
+   "issue_number": 197,
+   "issue_url": "https://github.com/ispx-limited/traffix-community/issues/197",
+   "published_at": "2026-11-28T16:21:45.734844+00:00",
+   "updated_at": "2026-11-28T16:21:45.734844+00:00"
+  },
+  {
    "id": 90,
    "title": {
     "id": 87,
