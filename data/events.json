@@ -962,16 +962,16 @@
    "date_precision": "month",
    "preload_at": null,
    "preload_precision": "day",
-   "size_gb": 15.0,
+   "size_gb": 2.9,
    "size_basis": "estimated",
    "service": null,
    "popularity_tier": "high",
-   "impact_score": 39,
-   "summary": "Arrowhead's Steam developer blog of November 2026 says Major Update 8.0 arrives in early December 2026, with no exact day, so the date is month precision. No page states the download size. The 15 GB estimate is taken from the previous December major update, 1.005.000 on 2025-12-02, listed at 15 GB on the Helldivers wiki.",
+   "impact_score": 36,
+   "summary": "Arrowhead's developer blog, as quoted by timesaver.gg, only says Update 8.0 arrives in early December 2026, so the date is month precision. No size is announced. The 2.9 GB estimate is taken from the previous major update, Update 7.2, listed at 2.9 GB on helldivers.wiki.gg.",
    "issue_number": 50,
    "issue_url": "https://github.com/ispx-limited/traffix-community/issues/50",
    "published_at": "2026-11-17T13:45:04.391671+00:00",
-   "updated_at": "2026-11-17T13:45:04.391671+00:00"
+   "updated_at": "2026-11-29T03:23:17.159598+00:00"
   },
   {
    "id": 94,
