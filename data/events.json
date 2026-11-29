@@ -1632,6 +1632,38 @@
    "updated_at": "2026-11-21T16:20:13.872696+00:00"
   },
   {
+   "id": 100,
+   "title": {
+    "id": 91,
+    "name": "DRAGON BALL XENOVERSE 3",
+    "slug": "dragon-ball-xenoverse-3",
+    "steam_app_id": 1857810,
+    "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1857810/490f0970c1a2e15663100ae2a265a4b694832e46/header.jpg?t=1788505202"
+   },
+   "kind": "game_release",
+   "name": "DRAGON BALL XENOVERSE 3",
+   "version": null,
+   "platforms": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "starts_at": "2027-01-01T00:00:00+00:00",
+   "date_precision": "year",
+   "preload_at": null,
+   "preload_precision": "day",
+   "size_gb": 19.27,
+   "size_basis": "estimated",
+   "service": null,
+   "popularity_tier": "high",
+   "impact_score": 40,
+   "summary": "Bandai Namco's Dragon Ball action RPG, stated for 2027 only (Bandai Namco's European page says Late 2027). Size is estimated at about 19.27 GB, taken from the previous game, Dragon Ball Xenoverse 2 on PS5, as reported by MP1st. No stated size or preload yet.",
+   "issue_number": 198,
+   "issue_url": "https://github.com/ispx-limited/traffix-community/issues/198",
+   "published_at": "2026-11-29T16:17:13.108778+00:00",
+   "updated_at": "2026-11-29T16:17:13.108778+00:00"
+  },
+  {
    "id": 82,
    "title": {
     "id": 27,
