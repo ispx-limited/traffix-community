@@ -2251,6 +2251,38 @@
    "updated_at": "2026-11-28T16:21:45.734844+00:00"
   },
   {
+   "id": 101,
+   "title": {
+    "id": 92,
+    "name": "JOIN US",
+    "slug": "join-us",
+    "steam_app_id": 3401960,
+    "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3401960/8d6f3ab1edcf0145fce796c7e329f86edb4730af/header.jpg?t=1794590505"
+   },
+   "kind": "game_release",
+   "name": "JOIN US",
+   "version": null,
+   "platforms": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "starts_at": "2027-03-01T00:00:00+00:00",
+   "date_precision": "month",
+   "preload_at": null,
+   "preload_precision": "day",
+   "size_gb": 20.0,
+   "size_basis": "stated",
+   "service": null,
+   "popularity_tier": "medium",
+   "impact_score": 25,
+   "summary": "Co-op doomsday-cult survival game from Wolf Haus Games, planned for March 2027 on PC, Xbox Series X|S and PS5 (also on Game Pass day one). Only the month is stated. Size is the 20 GB storage requirement on its Steam page.",
+   "issue_number": 208,
+   "issue_url": "https://github.com/ispx-limited/traffix-community/issues/208",
+   "published_at": "2026-12-02T16:15:11.697061+00:00",
+   "updated_at": "2026-12-02T16:15:11.697061+00:00"
+  },
+  {
    "id": 90,
    "title": {
     "id": 87,
