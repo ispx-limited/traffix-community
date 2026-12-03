@@ -1664,6 +1664,38 @@
    "updated_at": "2026-11-29T16:17:13.108778+00:00"
   },
   {
+   "id": 102,
+   "title": {
+    "id": 93,
+    "name": "Rev. NOiR",
+    "slug": "rev-noir",
+    "steam_app_id": 3353450,
+    "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3353450/7d190f8094a2654ff005b9d8816a4020202de27c/header.jpg?t=1789435058"
+   },
+   "kind": "game_release",
+   "name": "Rev. NOiR",
+   "version": null,
+   "platforms": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "starts_at": "2027-01-01T00:00:00+00:00",
+   "date_precision": "year",
+   "preload_at": null,
+   "preload_precision": "day",
+   "size_gb": 100.0,
+   "size_basis": "stated",
+   "service": null,
+   "popularity_tier": "medium",
+   "impact_score": 45,
+   "summary": "Konami and ILCA RPG, dated only as 2027 (no month or day yet). Size is the 100 GB storage requirement stated on its Steam page, which is for the PC build. Platforms PS5, Xbox Series and PC come from Konami's page badges, which are not a written list. No preload is announced.",
+   "issue_number": 210,
+   "issue_url": "https://github.com/ispx-limited/traffix-community/issues/210",
+   "published_at": "2026-12-03T16:11:28.481834+00:00",
+   "updated_at": "2026-12-03T16:11:28.481834+00:00"
+  },
+  {
    "id": 82,
    "title": {
     "id": 27,
