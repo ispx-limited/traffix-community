@@ -1696,6 +1696,39 @@
    "updated_at": "2026-12-03T16:11:28.481834+00:00"
   },
   {
+   "id": 103,
+   "title": {
+    "id": 94,
+    "name": "Armatus",
+    "slug": "armatus",
+    "steam_app_id": 3660710,
+    "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3660710/b5b7ba15558e1c278799ff66092b2ff4b5decc20/header.jpg?t=1794888829"
+   },
+   "kind": "game_release",
+   "name": "Armatus",
+   "version": null,
+   "platforms": [
+    "pc",
+    "playstation",
+    "xbox",
+    "switch"
+   ],
+   "starts_at": "2027-01-07T00:00:00+00:00",
+   "date_precision": "day",
+   "preload_at": null,
+   "preload_precision": "day",
+   "size_gb": 60.0,
+   "size_basis": "stated",
+   "service": null,
+   "popularity_tier": "medium",
+   "impact_score": 35,
+   "summary": "Armatus by Counterplay Games, published by Fictions, launches 7 January 2027 on Steam, Microsoft Store, Xbox Series X|S (including Game Pass), PS5 and Switch 2. Steam lists 60 GB of storage. No preload is announced on the Steam page. Platform list comes from press reports (Gematsu and others) found in search, not from a page I opened.",
+   "issue_number": 236,
+   "issue_url": "https://github.com/ispx-limited/traffix-community/issues/236",
+   "published_at": "2026-12-10T16:02:21.884887+00:00",
+   "updated_at": "2026-12-10T16:02:21.884887+00:00"
+  },
+  {
    "id": 82,
    "title": {
     "id": 27,
