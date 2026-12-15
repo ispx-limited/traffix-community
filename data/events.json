@@ -2753,6 +2753,37 @@
    "updated_at": "2026-12-11T16:04:59.628710+00:00"
   },
   {
+   "id": 110,
+   "title": {
+    "id": 98,
+    "name": "Sword & Fairy: The Twin Blades",
+    "slug": "sword-fairy-the-twin-blades",
+    "steam_app_id": 4454130,
+    "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4454130/e5db8f27ec957af06584089f5d90ee5a17b6c3cc/header.jpg?t=1796973199"
+   },
+   "kind": "game_release",
+   "name": "Sword & Fairy: The Twin Blades",
+   "version": null,
+   "platforms": [
+    "pc",
+    "playstation"
+   ],
+   "starts_at": "2027-05-27T00:00:00+00:00",
+   "date_precision": "day",
+   "preload_at": null,
+   "preload_precision": "day",
+   "size_gb": 130.0,
+   "size_basis": "stated",
+   "service": null,
+   "popularity_tier": "medium",
+   "impact_score": 52,
+   "summary": "Unreal Engine 5 remake of Sword & Fairy 4 for PS5 and PC (Steam, Epic). Steam shows 27 May 2027, while press and the publisher say 28 May 2027, probably a time-zone difference. Steam lists 130 GB of storage. No preload is mentioned on the store page.",
+   "issue_number": 258,
+   "issue_url": "https://github.com/ispx-limited/traffix-community/issues/258",
+   "published_at": "2026-12-15T16:05:03.022369+00:00",
+   "updated_at": "2026-12-15T16:05:03.022369+00:00"
+  },
+  {
    "id": 62,
    "title": {
     "id": 61,
