@@ -1887,6 +1887,39 @@
    "updated_at": "2026-11-17T16:04:31.883215+00:00"
   },
   {
+   "id": 112,
+   "title": {
+    "id": 100,
+    "name": "Arizona Sunshine Remake",
+    "slug": "arizona-sunshine-remake",
+    "steam_app_id": null,
+    "image_url": "https://gamingbolt.com/wp-content/uploads/2026/10/Arizona-Sunshine-Remake.jpg"
+   },
+   "kind": "game_release",
+   "name": "Arizona Sunshine Remake",
+   "version": null,
+   "platforms": [
+    "pc",
+    "playstation",
+    "xbox",
+    "switch"
+   ],
+   "starts_at": "2027-01-21T00:00:00+00:00",
+   "date_precision": "day",
+   "preload_at": null,
+   "preload_precision": "day",
+   "size_gb": 12.0,
+   "size_basis": "estimated",
+   "service": null,
+   "popularity_tier": "low",
+   "impact_score": 8,
+   "summary": "Third-person (non-VR) remake from Vertigo Games, launching 21 January 2027 on PS5, Xbox Series, Switch 2 and PC. No page I opened states a download size and I found no preload window or store artwork, so size_gb is null and the entry waits for an owner. The Switch 2 pre-order is not open yet.",
+   "issue_number": 285,
+   "issue_url": "https://github.com/ispx-limited/traffix-community/issues/285",
+   "published_at": "2026-12-21T16:17:10.416306+00:00",
+   "updated_at": "2026-12-21T16:17:10.416306+00:00"
+  },
+  {
    "id": 73,
    "title": {
     "id": 71,
