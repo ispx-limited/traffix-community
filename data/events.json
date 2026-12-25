@@ -2525,6 +2525,40 @@
    "updated_at": "2026-12-02T16:15:11.697061+00:00"
   },
   {
+   "id": 119,
+   "title": {
+    "id": 107,
+    "name": "Wo Long 2: Wings of Ember",
+    "slug": "wo-long-2-wings-of-ember",
+    "steam_app_id": 4507990,
+    "image_url": "https://images.rpgsite.net/articles/cover/a3ecf1c/20587/cover/WoLong2-L.png"
+   },
+   "kind": "game_release",
+   "name": "Wo Long 2: Wings of Ember",
+   "version": null,
+   "platforms": [
+    "pc",
+    "playstation",
+    "xbox",
+    "switch"
+   ],
+   "starts_at": "2027-03-04T00:00:00+00:00",
+   "date_precision": "day",
+   "preload_at": null,
+   "preload_precision": "day",
+   "size_gb": 60.0,
+   "size_basis": "estimated",
+   "service": null,
+   "popularity_tier": "medium",
+   "audience": null,
+   "impact_score": 35,
+   "summary": "Team Ninja/Koei Tecmo sequel, early 2027 on PC, PS5, Xbox Series X|S and Switch 2, on Game Pass day one. Search results mention a March 4, 2027 date (Gematsu) but I could not open that page (403), so I report only the early-2027 period I read. About 60 GB, estimated from Wo Long: Fallen Dynasty's 60 GB Steam storage requirement. Artwork is press cover art, not a store header; waits for an owner.",
+   "issue_number": 131,
+   "issue_url": "https://github.com/ispx-limited/traffix-community/issues/131",
+   "published_at": "2026-12-25T16:24:56.833931+00:00",
+   "updated_at": "2026-12-25T16:24:56.833931+00:00"
+  },
+  {
    "id": 66,
    "title": {
     "id": 65,
