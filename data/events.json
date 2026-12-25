@@ -2525,6 +2525,38 @@
    "updated_at": "2026-12-02T16:15:11.697061+00:00"
   },
   {
+   "id": 120,
+   "title": {
+    "id": 108,
+    "name": "State of Decay 3",
+    "slug": "state-of-decay-3",
+    "steam_app_id": 1340720,
+    "image_url": "https://assets.xboxservices.com/assets/10/ba/10ba20e8-1de1-4ff6-8f94-61dd304f8656.jpg?n=555039994_GLP-Page-Hero-0_1083x1222.jpg"
+   },
+   "kind": "game_release",
+   "name": "State of Decay 3",
+   "version": null,
+   "platforms": [
+    "xbox",
+    "pc"
+   ],
+   "starts_at": "2027-03-02T00:00:00+00:00",
+   "date_precision": "day",
+   "preload_at": null,
+   "preload_precision": "day",
+   "size_gb": 30.0,
+   "size_basis": "estimated",
+   "service": null,
+   "popularity_tier": "medium",
+   "audience": null,
+   "impact_score": 27,
+   "summary": "Undead Labs' State of Decay 3 is dated only as 2027 on its Xbox page, for Xbox Series X|S and Windows PC. Press also mention PS5, which the Xbox page does not list, so it is left out. No size is stated; about 30 GB is estimated from State of Decay 2's 30 GB storage requirement on Steam. Closed beta is planned before the end of 2026.",
+   "issue_number": 109,
+   "issue_url": "https://github.com/ispx-limited/traffix-community/issues/109",
+   "published_at": "2026-12-25T16:25:44.162118+00:00",
+   "updated_at": "2026-12-25T16:25:44.162118+00:00"
+  },
+  {
    "id": 119,
    "title": {
     "id": 107,
