@@ -1818,6 +1818,37 @@
    "updated_at": "2026-12-25T16:16:54.928754+00:00"
   },
   {
+   "id": 118,
+   "title": {
+    "id": 106,
+    "name": "Car Mechanic Simulator 2027",
+    "slug": "car-mechanic-simulator-2027",
+    "steam_app_id": 2692660,
+    "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2692660/5b62cc8effdd7f4ca34a5a60fae8fc807ffeea9c/header.jpg?t=1794912141"
+   },
+   "kind": "game_release",
+   "name": "Car Mechanic Simulator 2027",
+   "version": null,
+   "platforms": [
+    "pc"
+   ],
+   "starts_at": "2027-01-01T00:00:00+00:00",
+   "date_precision": "quarter",
+   "preload_at": null,
+   "preload_precision": "day",
+   "size_gb": 50.0,
+   "size_basis": "stated",
+   "service": null,
+   "popularity_tier": "medium",
+   "audience": null,
+   "impact_score": 33,
+   "summary": "Red Dot Games / PlayWay car-repair sim with co-op, planned Q1 2027 on Steam. Steam lists 50 GB storage. No preload announced.",
+   "issue_number": 152,
+   "issue_url": "https://github.com/ispx-limited/traffix-community/issues/152",
+   "published_at": "2026-12-25T16:21:29.485970+00:00",
+   "updated_at": "2026-12-25T16:21:29.485970+00:00"
+  },
+  {
    "id": 103,
    "title": {
     "id": 94,
