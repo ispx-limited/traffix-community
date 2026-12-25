@@ -1786,6 +1786,38 @@
    "updated_at": "2026-12-25T16:14:08.002510+00:00"
   },
   {
+   "id": 116,
+   "title": {
+    "id": 104,
+    "name": "Kena: Scars of Kosmora",
+    "slug": "kena-scars-of-kosmora",
+    "steam_app_id": 3485810,
+    "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3485810/cdc09903826e4e34076552de69664202e51c0392/header.jpg?t=1776377221"
+   },
+   "kind": "game_release",
+   "name": "Kena: Scars of Kosmora",
+   "version": null,
+   "platforms": [
+    "pc",
+    "playstation"
+   ],
+   "starts_at": "2027-01-01T00:00:00+00:00",
+   "date_precision": "year",
+   "preload_at": null,
+   "preload_precision": "day",
+   "size_gb": 25.0,
+   "size_basis": "estimated",
+   "service": null,
+   "popularity_tier": "medium",
+   "audience": null,
+   "impact_score": 24,
+   "summary": "Ember Lab's sequel, published by PlayStation Publishing, is stated for 2027 on PS5 and PC with no day yet. The date is year precision only. About 25 GB is estimated from the Steam storage requirement of the first game, Kena: Bridge of Spirits; no page states this game's size.",
+   "issue_number": 248,
+   "issue_url": "https://github.com/ispx-limited/traffix-community/issues/248",
+   "published_at": "2026-12-25T16:16:54.928754+00:00",
+   "updated_at": "2026-12-25T16:16:54.928754+00:00"
+  },
+  {
    "id": 103,
    "title": {
     "id": 94,
