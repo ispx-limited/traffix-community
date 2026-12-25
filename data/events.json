@@ -2810,6 +2810,40 @@
    "updated_at": "2026-12-11T16:04:53.390483+00:00"
   },
   {
+   "id": 117,
+   "title": {
+    "id": 105,
+    "name": "Lords of the Fallen II",
+    "slug": "lords-of-the-fallen-ii",
+    "steam_app_id": 4767480,
+    "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4767480/a34e3c4d4088e71c7d2cdc5445dc950abd2521db/header.jpg?t=1794917531"
+   },
+   "kind": "game_release",
+   "name": "Lords of the Fallen II",
+   "version": null,
+   "platforms": [
+    "pc",
+    "playstation",
+    "xbox",
+    "switch"
+   ],
+   "starts_at": "2027-04-29T00:00:00+00:00",
+   "date_precision": "day",
+   "preload_at": null,
+   "preload_precision": "day",
+   "size_gb": 45.0,
+   "size_basis": "estimated",
+   "service": null,
+   "popularity_tier": "medium",
+   "audience": null,
+   "impact_score": 31,
+   "summary": "Releases 29 April 2027 per its Steam page. Size is an estimate of about 45 GB, from the first Lords of the Fallen's Steam storage requirement. No preload announced.",
+   "issue_number": 160,
+   "issue_url": "https://github.com/ispx-limited/traffix-community/issues/160",
+   "published_at": "2026-12-25T16:21:11.865730+00:00",
+   "updated_at": "2026-12-25T16:21:11.865730+00:00"
+  },
+  {
    "id": 92,
    "title": {
     "id": 27,
