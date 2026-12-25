@@ -2522,6 +2522,35 @@
    "updated_at": "2026-11-20T16:19:32.226520+00:00"
   },
   {
+   "id": 114,
+   "title": {
+    "id": 102,
+    "name": "Naoya Inoue vs Bruce Carrington",
+    "slug": "naoya-inoue-vs-bruce-carrington",
+    "steam_app_id": null,
+    "image_url": null
+   },
+   "kind": "live_stream",
+   "name": "Inoue vs Carrington, WBC featherweight title, Tokyo Dome (Netflix)",
+   "version": null,
+   "platforms": [],
+   "starts_at": "2027-03-09T00:00:00+00:00",
+   "date_precision": "day",
+   "preload_at": null,
+   "preload_precision": "day",
+   "size_gb": null,
+   "size_basis": "stated",
+   "service": "netflix",
+   "popularity_tier": "high",
+   "audience": null,
+   "impact_score": 47,
+   "summary": "World title fight streamed live on Netflix worldwide at no extra cost to members. Day set by Netflix; start time not yet announced. It is a Tokyo evening card, so the UK stream falls in the morning or early hours. The fighters are not British, so UK interest is lower than for a British card. Audience tier is high, not massive.",
+   "issue_number": 312,
+   "issue_url": "https://github.com/ispx-limited/traffix-community/issues/312",
+   "published_at": "2026-12-25T16:11:26.089158+00:00",
+   "updated_at": "2026-12-25T16:11:26.089158+00:00"
+  },
+  {
    "id": 68,
    "title": {
     "id": 67,
