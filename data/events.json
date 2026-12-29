@@ -2201,6 +2201,37 @@
    "updated_at": "2026-11-26T16:06:48.422510+00:00"
   },
   {
+   "id": 121,
+   "title": {
+    "id": 109,
+    "name": "Tropico 7",
+    "slug": "tropico-7",
+    "steam_app_id": 1853440,
+    "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1853440/cfa41f10c2e878497d77e100f9be08224eb686b9/header.jpg?t=1793722109"
+   },
+   "kind": "game_release",
+   "name": "Tropico 7",
+   "version": null,
+   "platforms": [
+    "pc"
+   ],
+   "starts_at": "2027-01-28T00:00:00+00:00",
+   "date_precision": "day",
+   "preload_at": null,
+   "preload_precision": "day",
+   "size_gb": 40.0,
+   "size_basis": "stated",
+   "service": null,
+   "popularity_tier": "medium",
+   "audience": null,
+   "impact_score": 30,
+   "summary": "Kalypso/Gaming Minds city-builder, also on PS5 and Xbox Series (day one on Game Pass). Steam lists 28 January 2027 and 40 GB storage. No preload announcement found.",
+   "issue_number": 129,
+   "issue_url": "https://github.com/ispx-limited/traffix-community/issues/129",
+   "published_at": "2026-12-29T16:13:23.892931+00:00",
+   "updated_at": "2026-12-29T16:13:23.892931+00:00"
+  },
+  {
    "id": 52,
    "title": {
     "id": 51,
