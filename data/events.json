@@ -1849,6 +1849,39 @@
    "updated_at": "2026-12-25T16:21:29.485970+00:00"
   },
   {
+   "id": 122,
+   "title": {
+    "id": 110,
+    "name": "Senua",
+    "slug": "senua",
+    "steam_app_id": 3676410,
+    "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/06/Key-Art-f25498b526451edba564.jpg"
+   },
+   "kind": "game_release",
+   "name": "Senua",
+   "version": null,
+   "platforms": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "starts_at": "2027-01-01T00:00:00+00:00",
+   "date_precision": "year",
+   "preload_at": null,
+   "preload_precision": "day",
+   "size_gb": 70.0,
+   "size_basis": "estimated",
+   "service": null,
+   "popularity_tier": "high",
+   "audience": null,
+   "impact_score": 65,
+   "summary": "Ninja Theory's new action-adventure Hellblade follow-up, revealed at the Xbox Games Showcase 2026, day-one on Game Pass. Only the year 2027 is stated, so starts_at is the first day of the year. About 70 GB, estimated from the 70 GB storage requirement of Senua's Saga: Hellblade II on Steam; no page states Senua's own size. Platforms: Xbox Series X|S, PC and PS5 per Xbox Wire and press.",
+   "issue_number": 130,
+   "issue_url": "https://github.com/ispx-limited/traffix-community/issues/130",
+   "published_at": "2026-12-30T16:30:12.867206+00:00",
+   "updated_at": "2026-12-30T16:30:12.867206+00:00"
+  },
+  {
    "id": 103,
    "title": {
     "id": 94,
