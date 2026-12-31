@@ -2265,6 +2265,35 @@
    "updated_at": "2026-12-29T16:13:23.892931+00:00"
   },
   {
+   "id": 123,
+   "title": {
+    "id": 111,
+    "name": "Daniel Dubois vs Joseph Parker",
+    "slug": "daniel-dubois-vs-joseph-parker",
+    "steam_app_id": null,
+    "image_url": null
+   },
+   "kind": "live_stream",
+   "name": "New Year's Retribution: Dubois vs Parker, WBO heavyweight title, Co-op Live, Manchester",
+   "version": null,
+   "platforms": [],
+   "starts_at": "2027-01-30T00:00:00+00:00",
+   "date_precision": "day",
+   "preload_at": null,
+   "preload_precision": "day",
+   "size_gb": null,
+   "size_basis": "stated",
+   "service": "dazn",
+   "popularity_tier": "high",
+   "audience": null,
+   "impact_score": 47,
+   "summary": "Updates the known Dubois proposal. Queensberry's page names the opponent as Joseph Parker (not Mark Parker) and gives venue Co-op Live Arena, Manchester, on Saturday 30 January 2027. The broadcaster is unconfirmed: most press reports say DAZN, while one boxingnews.com listing says Sky Sports, and none of these is a tier A page. Ring-walk time is not announced.",
+   "issue_number": 266,
+   "issue_url": "https://github.com/ispx-limited/traffix-community/issues/266",
+   "published_at": "2026-12-31T16:14:14.711070+00:00",
+   "updated_at": "2026-12-31T16:14:14.711070+00:00"
+  },
+  {
    "id": 52,
    "title": {
     "id": 51,
