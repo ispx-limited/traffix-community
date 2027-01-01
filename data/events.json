@@ -3307,6 +3307,35 @@
    "updated_at": "2027-01-01T16:15:28.812528+00:00"
   },
   {
+   "id": 129,
+   "title": {
+    "id": 115,
+    "name": "England v Denmark, FIFA Women's World Cup 2027",
+    "slug": "england-v-denmark-fifa-women-s-world-cup-2027",
+    "steam_app_id": null,
+    "image_url": null
+   },
+   "kind": "live_stream",
+   "name": "England v Denmark, FIFA Women's World Cup 2027 Group B (BBC)",
+   "version": null,
+   "platforms": [],
+   "starts_at": "2027-07-05T19:00:00+00:00",
+   "date_precision": "hour",
+   "preload_at": null,
+   "preload_precision": "day",
+   "size_gb": null,
+   "size_basis": "stated",
+   "service": "bbc_iplayer",
+   "popularity_tier": "massive",
+   "audience": null,
+   "impact_score": 75,
+   "summary": "England's third group match, live on BBC TV and BBC iPlayer at 8pm UK (BST), 19:00 UTC. The known England group-stage proposal mentions this date without a time or its own entry.",
+   "issue_number": 370,
+   "issue_url": "https://github.com/ispx-limited/traffix-community/issues/370",
+   "published_at": "2027-01-01T16:15:50.255184+00:00",
+   "updated_at": "2027-01-01T16:15:50.255184+00:00"
+  },
+  {
    "id": 98,
    "title": {
     "id": 27,
