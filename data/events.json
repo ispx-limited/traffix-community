@@ -1916,6 +1916,37 @@
    "updated_at": "2026-12-10T16:02:21.884887+00:00"
   },
   {
+   "id": 126,
+   "title": {
+    "id": 112,
+    "name": "Ember and Blade",
+    "slug": "ember-and-blade",
+    "steam_app_id": 3470500,
+    "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3470500/dc8ca41922701c343626e6ae185013875faf7c16/header.jpg?t=1798617594"
+   },
+   "kind": "game_release",
+   "name": "Ember and Blade (Early Access)",
+   "version": null,
+   "platforms": [
+    "pc"
+   ],
+   "starts_at": "2027-01-07T00:00:00+00:00",
+   "date_precision": "day",
+   "preload_at": null,
+   "preload_precision": "day",
+   "size_gb": 15.0,
+   "size_basis": "stated",
+   "service": null,
+   "popularity_tier": "medium",
+   "audience": null,
+   "impact_score": 18,
+   "summary": "LINE Games' dark fantasy roguelite action RPG enters Early Access on PC via Steam and Epic. Steam lists 7 Jan 2027, which is the Americas-time view of an 8 Jan 00:00 UTC launch according to press. Consoles follow at the full release in H1 2027. Steam lists 15 GB storage. Press reported more than 110,000 Steam wishlists as of December, but I did not open a page stating that, so it is not given as audience.",
+   "issue_number": 365,
+   "issue_url": "https://github.com/ispx-limited/traffix-community/issues/365",
+   "published_at": "2027-01-01T16:03:32.926924+00:00",
+   "updated_at": "2027-01-01T16:03:32.926924+00:00"
+  },
+  {
    "id": 82,
    "title": {
     "id": 27,
