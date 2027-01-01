@@ -3249,6 +3249,35 @@
    "updated_at": "2026-11-23T16:20:38.287085+00:00"
   },
   {
+   "id": 127,
+   "title": {
+    "id": 113,
+    "name": "England v Morocco, FIFA Women's World Cup 2027",
+    "slug": "england-v-morocco-fifa-women-s-world-cup-2027",
+    "steam_app_id": null,
+    "image_url": null
+   },
+   "kind": "live_stream",
+   "name": "England v Morocco, FIFA Women's World Cup 2027 Group B (kick-off time for known proposal)",
+   "version": null,
+   "platforms": [],
+   "starts_at": "2027-06-25T19:00:00+00:00",
+   "date_precision": "hour",
+   "preload_at": null,
+   "preload_precision": "day",
+   "size_gb": null,
+   "size_basis": "stated",
+   "service": "itvx",
+   "popularity_tier": "massive",
+   "audience": null,
+   "impact_score": 75,
+   "summary": "Lionesses' opening group match, live and free on ITV1 and ITVX. ITV states 8pm UK (BST), which is 19:00 UTC. Adds the kick-off time to the known England group-stage proposal.",
+   "issue_number": 368,
+   "issue_url": "https://github.com/ispx-limited/traffix-community/issues/368",
+   "published_at": "2027-01-01T16:15:07.231172+00:00",
+   "updated_at": "2027-01-01T16:15:07.231172+00:00"
+  },
+  {
    "id": 98,
    "title": {
     "id": 27,
